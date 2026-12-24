@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20142-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
+[![PR #5059](https://img.shields.io/badge/unsolved--science-PR%20%235059-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5059)
 
 **Source:** Daniel Pellicer, *"Developments and open problems on chiral polytopes"*, *Ars Mathematica Contemporanea*, Vol. 5, No. 2, pp. 333–354 (2012), DOI `10.26493/1855-3974.183.8a2`, **Problem 13** (Section 5, p. 343, `FORM-20142`):
 
